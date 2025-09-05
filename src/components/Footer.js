@@ -15,7 +15,8 @@ const Footer = () => {
         {/* Navigation Links */}
         <div className="mb-2">
           <Link href="/coverage" className="text-muted me-3 text-decoration-none">Coverage</Link>
-          <Link href="/contribute" className="text-muted me-3 text-decoration-none">Contribute</Link>        
+          <Link href="/contribute" className="text-muted me-3 text-decoration-none">Contribute</Link>  
+          <Link href="/resources" className="text-muted me-3 text-decoration-none">Resources</Link>       
         </div>
 
         {/* Attribution */}

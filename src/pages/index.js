@@ -53,7 +53,7 @@ export default function Home() {
           </div> 
  
 
-{/* How It Works Section */}
+
 <div className="row mainRow py-5 border-top">
   <div className="col-lg-12 text-center mb-4">
     <h2 className="poppins-bold">How OpenPIIMap Works</h2>
@@ -94,7 +94,7 @@ export default function Home() {
 </div>
 
 
-{/* Why It Matters Section */}
+
 <div className="row mainRow py-5 border-top">
   <div className="col-lg-12 text-center mb-4">
     <h2 className="poppins-bold">Why OpenPIIMap Matters</h2>
@@ -136,48 +136,157 @@ export default function Home() {
   </div>
 </div>
 
-{/* Global Privacy Framework Highlights */}
-<div className="row mt-4 mb-4">
+
+
+<div className="row mt-4 mb-4 d-flex align-items-stretch">
   <div className="col-md-4">
-    <div className="squareBox boxDark bs_default">
+    <div className="squareBox boxDark bs_default h-100">
       <p className='squareBoxTitle'>GDPR – Europe</p>
       <p className='squareBoxText'>Defines personal data as any information relating to an identified or identifiable person. Includes strict rules for consent, access, and erasure.</p>
     </div>
   </div>
   <div className="col-md-4">
-    <div className="squareBox boxDark bs_default">
+    <div className="squareBox boxDark bs_default h-100">
       <p className='squareBoxTitle'>HIPAA – United States</p>
       <p className='squareBoxText'>Focuses on protecting health data (PHI). Defines 18 identifiers and mandates anonymization or expert determination for compliance.</p>
     </div>
   </div>
   <div className="col-md-4">
-    <div className="squareBox boxDark bs_default">
+    <div className="squareBox boxDark bs_default h-100">
       <p className='squareBoxTitle'>CPRA – California</p>
       <p className='squareBoxText'>Expands CCPA by defining sensitive personal information (SPI), adding rights to limit data use, and requiring data minimization.</p>
     </div>
   </div>
 </div>
 
-<div className="row mt-4 mb-4">
+
+<div className="row mt-4 mb-4 d-flex align-items-stretch">
   <div className="col-md-4">
-    <div className="squareBox bs_default">
+    <div className="squareBox bs_default h-100">
       <p className='squareBoxTitle'>DPDPB – India</p>
       <p className='squareBoxText'>India’s new Digital Personal Data Protection Bill introduces consent-based processing, cross-border controls, and privacy-by-design principles.</p>
     </div>
   </div>
   <div className="col-md-4">
-    <div className="squareBox bs_default">
+    <div className="squareBox bs_default h-100">
       <p className='squareBoxTitle'>LGPD – Brazil</p>
       <p className='squareBoxText'>Defines personal data broadly and includes legal bases for processing, data subject rights, and national enforcement authority (ANPD).</p>
     </div>
   </div>
   <div className="col-md-4">
-    <div className="squareBox bs_default">
+    <div className="squareBox bs_default h-100">
       <p className='squareBoxTitle'>PIPEDA – Canada</p>
       <p className='squareBoxText'>Applies to private-sector organizations. Requires meaningful consent and safeguards for identifiable information in commercial activity.</p>
     </div>
   </div>
 </div>
+
+
+<div className="row mt-4 mb-4 d-flex align-items-stretch ">
+  <div className="col-md-4">
+    <div className="squareBox  bs_default h-100 boxDark">
+      <p className='squareBoxTitle'>APPI – Japan</p>
+      <p className='squareBoxText'>Protects personal information with defining requirements for obtaining, adjusting, and deleting data and includes a mechanism for cross-border transfers.</p>
+    </div>
+  </div>
+  <div className="col-md-4">
+    <div className="squareBox bs_default h-100 boxDark">
+      <p className='squareBoxTitle'>CDPA – Virginia</p>
+      <p className='squareBoxText'>Virginia's Consumer Data Protection Act provides consumer rights to access, delete, and correct personal data, and opts-out of targeted advertising.</p>
+    </div>
+  </div>
+  <div className="col-md-4">
+    <div className="squareBox bs_default h-100 boxDark">
+      <p className='squareBoxTitle'>POPIA – South Africa</p>
+      <p className='squareBoxText'>Sets conditions for the lawful processing of personal information, balancing the right to privacy with legitimate interests of data handlers.</p>
+    </div>
+  </div>
+</div>
+<div className="row mt-4 mb-4 d-flex align-items-stretch">
+  <div className="col-md-4">
+    <div className="squareBox bs_default h-100 ">
+      <p className='squareBoxTitle'>PDPA – Singapore</p>
+      <p className='squareBoxText'>Governs the collection, use, and disclosure of data by organizations. Includes consent, purpose limitation, and data protection officer requirements.</p>
+    </div>
+  </div>
+  <div className="col-md-4">
+    <div className="squareBox bs_default h-100 ">
+      <p className='squareBoxTitle'>FIPA – Russia</p>
+      <p className='squareBoxText'>Requires local data storage and processing for Russian citizens' personal data. Imposes strict controls on cross-border transfers.</p>
+    </div>
+  </div>
+  <div className="col-md-4">
+    <div className="squareBox bs_default h-100 ">
+      <p className='squareBoxTitle'>CCPA – California</p>
+      <p className='squareBoxText'>Provides consumers with the right to know what personal information businesses collect about them and the right to delete that data.</p>
+    </div>
+  </div>
+</div>
+
+
+<div className="row mt-4 mb-4 d-flex align-items-stretch">
+  <div className="col-md-4 ">
+    <div className="squareBox bs_default h-100 boxDark">
+      <p className='squareBoxTitle'>PCI DSS – Global</p>
+      <p className='squareBoxText'>A set of security standards for businesses that handle branded credit cards from major card schemes. Focuses on data security and protection.</p>
+    </div>
+  </div>
+  <div className="col-md-4">
+    <div className="squareBox bs_default h-100 boxDark">
+      <p className='squareBoxTitle'>VCDPA – Virginia</p>
+      <p className='squareBoxText'>Virginia's updated privacy act provides more specific rights to consumers, similar to CPRA, focusing on data access, deletion, and opt-out options.</p>
+    </div>
+  </div>
+  <div className="col-md-4">
+    <div className="squareBox bs_default h-100 boxDark">
+      <p className='squareBoxTitle'>GDPR – Brazil</p>
+      <p className='squareBoxText'>Brazil’s GDPR equivalent (LGPD) protects personal data with a focus on data subject rights, consent, and clear legal bases for processing.</p>
+    </div>
+  </div>
+</div>
+<div className="row mt-4 mb-4 d-flex align-items-stretch">
+  <div className="col-md-4">
+    <div className="squareBox bs_default h-100 ">
+      <p className='squareBoxTitle'>APPI – South Korea</p>
+      <p className='squareBoxText'>The Personal Information Protection Act (PIPA) governs the collection, use, and disclosure of personal data in South Korea. It focuses on user consent, data security, and clear purpose limitation.</p>
+    </div>
+  </div>
+  <div className="col-md-4">
+    <div className="squareBox bs_default h-100 ">
+      <p className='squareBoxTitle'>GDPR – Switzerland</p>
+      <p className='squareBoxText'>Switzerland's Federal Act on Data Protection (FADP) has been updated to align more closely with the EU's GDPR. It sets rules for the processing of personal data and includes strong data security requirements.</p>
+    </div>
+  </div>
+  <div className="col-md-4">
+    <div className="squareBox bs_default h-100 ">
+      <p className='squareBoxTitle'>NDPR – Nigeria</p>
+      <p className='squareBoxText'>The Nigeria Data Protection Regulation (NDPR) provides a legal framework for data protection and privacy in Nigeria. It mandates data security, user consent, and a Data Protection Officer for organizations.</p>
+    </div>
+  </div>
+</div>
+
+
+<div className="row mt-4 mb-4 d-flex align-items-stretch">
+  <div className="col-md-4">
+    <div className="squareBox bs_default h-100 boxDark">
+      <p className='squareBoxTitle'>LGPD – Argentina</p>
+      <p className='squareBoxText'>Argentina's Personal Data Protection Act (Law 25,326) provides comprehensive data privacy rights. It requires data controllers to obtain consent and notify users about data processing activities.</p>
+    </div>
+  </div>
+  <div className="col-md-4">
+    <div className="squareBox bs_default h-100 boxDark">
+      <p className='squareBoxTitle'>CDPA – Washington</p>
+      <p className='squareBoxText'>The Washington Privacy Act (WPA) provides consumers with rights over their personal data, including the right to access, correct, delete, and opt-out of data processing for targeted advertising.</p>
+    </div>
+  </div>
+  <div className="col-md-4">
+    <div className="squareBox bs_default h-100 boxDark">
+      <p className='squareBoxTitle'>PIPEDA – Australia</p>
+      <p className='squareBoxText'>The Privacy Act 1988 (Australia) has been a model for many privacy laws. Its principles focus on the fair handling of personal information and data breach notification rules.</p>
+    </div>
+  </div>
+</div>
+
 
 
         </main>

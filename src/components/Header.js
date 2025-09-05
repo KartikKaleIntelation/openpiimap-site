@@ -81,6 +81,14 @@ const Header = () => {
                                             Contribute
                                         </Link>
                                     </li>
+                                    <li className="nav-item">
+                                        <Link
+                                            className={`nav-link ${isActive("/resources") ? "active-link" : ""}`}
+                                            href="/resources"
+                                        >
+                                            Resources
+                                        </Link>
+                                    </li>
                                 </ul>
                                 </div>
                             </div>
